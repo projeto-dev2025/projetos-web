@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos — Jhonatas Augusto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Jhonatas Augusto</h1>
+    <p class="sub">Desenvolvedor Front-End Júnior — Criando Experiências Digitais Futuristas 💜</p>
+</header>
+
+<section class="projects">
+    <h2>Meus Projetos</h2>
+
+    <div class="project-card">
+        <h3>Widget Interativo</h3>
+        <button class="btn" onclick="openLink('https://site-front-end.github.io/widget-/')">Acessar Projeto</button>
+    </div>
+
+    <div class="project-card">
+        <h3>Landing Page</h3>
+        <button class="btn" onclick="openLink('https://site-front-end.github.io/landing-page/')">Acessar Projeto</button>
+    </div>
+
+    <div class="project-card">
+        <h3>E-commerce</h3>
+        <button class="btn" onclick="openLink('https://site-front-end.github.io/e-commerce-/')">Acessar Projeto</button>
+    </div>
+
+    <div class="project-card">
+        <h3>Dashboard</h3>
+        <button class="btn" onclick="openLink('https://projeto-dev2025.github.io/dashboard-/')">Acessar Projeto</button>
+    </div>
+
+    <div class="project-card">
+        <h3>Blog</h3>
+        <button class="btn" onclick="openLink('https://projeto-dev2025.github.io/blog/')">Acessar Projeto</button>
+    </div>
+
+    <div class="project-card">
+        <h3>Página de Contato</h3>
+        <button class="btn" onclick="openLink('https://projeto-dev2025.github.io/contato-/')">Acessar Página</button>
+    </div>
+
+    <div class="project-card">
+        <h3>Sobre Mim</h3>
+        <button class="btn" onclick="openLink('https://projeto-dev2025.github.io/sobre-mim/')">Acessar Página</button>
+    </div>
+
+</section>
+
+<!-- Botão fixo de informações de contato -->
+<button id="contact-fixed-btn" onclick="showContact()">Informações de Contato</button>
+
+<footer>
+    <p class="credit">Portfólio — <strong>Jhonatas Augusto</strong></p>
+</footer>
+
+<!-- Painel de Contato -->
+<div id="contact-panel" class="contact-info">
+    <h3>Informações de Contato</h3>
+    <p>📧 Email: jhonatasdotrabalho@gmail.com</p>
+    <p>📱 WhatsApp: (81) 9 8453-9352</p>
+    <button class="close-btn" onclick="hideContact()">Fechar</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
